@@ -4,9 +4,9 @@ Animated holiday scenes for people who live in a terminal, made of DevOps words.
 
 ## 🎄 Christmas
 
-Commands from `git` to a running deployment form the tree. Lights turn around it, snow falls, and the pipeline runs down the branches until all 25 presents are delivered.
+Santa flies past the moon in a sleigh pulled by five gazelles, a Moroccan answer to reindeer. Below, commands from `git` to a running deployment form the tree: lights turn around it, snow falls, and the pipeline runs down the branches until all 25 presents are delivered.
 
-![Christmas tree made of DevOps commands, with turning lights and falling snow](images/christmas.svg)
+![Christmas tree made of DevOps commands, with Santa and his gazelles flying past the moon](images/christmas.svg)
 
 ## 🎃 Halloween
 
@@ -46,7 +46,7 @@ z = cos(angle)                       z > 0: in front, large and bright
 
 Each row starts at a slightly different angle, so the lights form a spiral.
 
-If your system is set to reduce motion, the images stay still.
+If your system is set to reduce motion, the images stay still and Santa stays home.
 
 ## Change it
 

@@ -10,6 +10,8 @@ WIDTH = 64
 LOOP = 12.0    # seconds before a scene starts again
 TYPED = 1.6    # seconds needed to type the command
 CENTER = WIDTH // 2
+SKY = 5        # empty rows above the tree, for the moon and Santa
+FLIGHT = 14.0  # seconds for Santa to cross the sky
 
 # color name: (hex for SVG, ANSI 256-color code)
 COLORS = {
@@ -68,7 +70,7 @@ def words(column, text, colors, offset=0):
 
 
 def christmas():
-    rows = [[(CENTER - 1, "★", "star")]]
+    rows = [[] for _ in range(SKY)] + [[(CENTER - 1, "★", "star")]]
     for number, command in enumerate(TREE):
         column = (WIDTH - len(command)) // 2
         rows.append(words(column, command, ["green", "white", "gold", "red"], number))
@@ -188,6 +190,6 @@ def halloween():
 
 SCENES = {"christmas": christmas, "halloween": halloween}
 TITLES = {
-    "christmas": "Christmas tree made of DevOps commands, with turning lights and falling snow",
+    "christmas": "Christmas tree made of DevOps commands, with Santa and his gazelles flying past the moon",
     "halloween": "Halloween pumpkin made of error messages, with a flickering candle and bats",
 }

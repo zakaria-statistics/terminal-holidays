@@ -9,7 +9,7 @@ import random
 from html import escape
 
 from scenes import (
-    COLORS, LIGHTS, LOOP, SCENES, SPIN, STRANDS, TITLES, TREE, TWIST, TYPED, WIDTH,
+    COLORS, FLIGHT, LIGHTS, LOOP, SCENES, SKY, SPIN, STRANDS, TITLES, TREE, TWIST, TYPED, WIDTH,
 )
 
 CHAR, LINE, MARGIN = 11, 25, 30
@@ -35,6 +35,21 @@ CHRISTMAS_CSS = f"""
 .star{{animation:pulse 2.4s ease-in-out infinite}}
 @keyframes halo{{50%{{opacity:.25;transform:scale(.7)}}}}
 .halo{{animation:halo 2.4s ease-in-out infinite}}
+.glow{{animation:halo 7s ease-in-out infinite}}
+@keyframes across{{from{{transform:translateX(-300px)}}to{{transform:translateX({PAGE + 80}px)}}}}
+.across{{animation:across {FLIGHT}s linear infinite}}
+@keyframes climb{{0%{{transform:translateY(118px) rotate(-7deg)}}30%{{transform:translateY(84px) rotate(-4deg)}}60%{{transform:translateY(92px) rotate(2deg)}}100%{{transform:translateY(56px) rotate(-9deg)}}}}
+.climb{{animation:climb {FLIGHT}s ease-in-out infinite}}
+@keyframes leap{{from{{transform:translateY(3px) rotate(4deg)}}to{{transform:translateY(-5px) rotate(-5deg)}}}}
+.leap{{animation:leap .42s ease-in-out infinite alternate}}
+@keyframes fore{{from{{transform:rotate(52deg)}}to{{transform:rotate(-12deg)}}}}
+@keyframes hind{{from{{transform:rotate(-50deg)}}to{{transform:rotate(12deg)}}}}
+.fore{{animation:fore .42s ease-in-out infinite alternate}}
+.hind{{animation:hind .42s ease-in-out infinite alternate}}
+@keyframes wave{{from{{transform:rotate(-14deg)}}to{{transform:rotate(16deg)}}}}
+.wave{{animation:wave .6s ease-in-out infinite alternate}}
+@keyframes spark{{0%{{opacity:1;transform:translate(0,0)}}100%{{opacity:0;transform:translate(-46px,16px)}}}}
+.spark{{animation:spark 1.2s linear infinite}}
 """
 
 HALLOWEEN_CSS = """
@@ -121,13 +136,84 @@ def snow(rng, count, height, near):
     return out
 
 
+def gazelle(x, y, coat, delay):
+    """A leaping gazelle facing right, with its hips and shoulders at joints."""
+    legs = f'fill="none" stroke="{coat}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"'
+    beat = f'style="animation-delay:-{delay}s"'
+    return (
+        f'<g transform="translate({x},{y})"><g class="leap" {beat}>'
+        f'<g transform="translate(-11,2)"><path class="hind" {beat} {legs} d="M0,0 L-7,8 L-17,11 M2,1 L-3,11 L-12,17"/></g>'
+        f'<g transform="translate(10,2)"><path class="fore" {beat} {legs} d="M0,0 L9,6 L18,5 M-2,1 L6,10 L15,11"/></g>'
+        f'<path d="M-16,-2 C-14,-9 2,-7 9,-9 C13,-12 15,-19 18,-23 C20,-26 25,-25 31,-20 C31,-17 26,-17 23,-17 '
+        f'C21,-10 19,-1 13,4 C6,8 -8,6 -13,5 C-16,4 -17,1 -16,-2Z" fill="{coat}"/>'
+        '<path d="M-10,5 C-4,8 6,8 13,3 C6,4 -4,4 -10,5Z" fill="#fff7ed"/>'
+        '<path d="M-11,2 C-3,4 6,4 14,-1" fill="none" stroke="#6b3f1d" stroke-width="1.8"/>'
+        f'<path d="M-15,-3 L-21,-7 M19,-23 L13,-25" stroke="{coat}" stroke-width="2.6" stroke-linecap="round"/>'
+        '<path d="M20,-24 C14,-29 21,-34 14,-41 M23,-24 C18,-29 25,-34 19,-41" fill="none" '
+        'stroke="#8b6b4a" stroke-width="1.8" stroke-linecap="round"/>'
+        '<circle cx="24.5" cy="-21.5" r="1.1" fill="#1c1917"/></g></g>'
+    )
+
+
+def sleigh():
+    """Santa, his sack and the sleigh, with the middle of the seat at 0,0."""
+    return (
+        '<circle cx="-22" cy="-17" r="15" fill="#15803d"/><path d="M-27,-31 L-17,-31" stroke="#fbbf24" stroke-width="3"/>'
+        '<rect x="-14" y="-23" width="11" height="11" fill="#60a5fa"/><path d="M-8.5,-23 V-12" stroke="#fff" stroke-width="2"/>'
+        # Santa: coat, belt, beard, face, hat, waving arm
+        '<path d="M-3,2 C-4,-16 2,-22 9,-22 C17,-22 21,-14 20,2Z" fill="#dc2626"/>'
+        '<path d="M-3,-5 H20.5" stroke="#1c1917" stroke-width="3"/>'
+        '<circle cx="10" cy="-28" r="7.5" fill="#f5c9a6"/>'
+        '<path d="M3,-28 C3,-15 16,-14 18,-27 C14,-24 8,-24 3,-28Z" fill="#fff"/>'
+        '<circle cx="13" cy="-29.5" r="1.1" fill="#1c1917"/>'
+        '<path d="M2,-32 C3,-43 13,-44 17,-33Z" fill="#dc2626"/><path d="M7,-41 C1,-44 -4,-40 -6,-35" '
+        'fill="none" stroke="#dc2626" stroke-width="5" stroke-linecap="round"/>'
+        '<circle cx="-7" cy="-33" r="3.2" fill="#fff"/><path d="M2,-32.500 H18" stroke="#fff" stroke-width="4" stroke-linecap="round"/>'
+        '<g transform="translate(15,-15)"><g class="wave"><path d="M0,0 L10,-9" stroke="#dc2626" stroke-width="6" '
+        'stroke-linecap="round"/><circle cx="13" cy="-12" r="3.5" fill="#fff"/></g></g>'
+        # Sleigh and runner
+        '<path d="M-42,-22 C-40,-8 -34,-4 -24,-4 H14 C24,-4 30,-8 36,-14 C38,4 30,14 18,14 H-22 C-38,14 -44,0 -42,-22Z" '
+        'fill="#b91c1c" stroke="#fbbf24" stroke-width="2"/>'
+        '<path d="M-20,14 V22 M14,14 V22 M-40,22 H26 C38,22 43,14 38,7" fill="none" stroke="#fbbf24" '
+        'stroke-width="2.6" stroke-linecap="round"/>'
+    )
+
+
+def santa(rng):
+    moon_x, moon_y = PAGE - 150, 92
+    out = [
+        '<defs><radialGradient id="moonlight"><stop stop-color="#fef3c7" stop-opacity=".5"/>'
+        '<stop offset="1" stop-color="#fef3c7" stop-opacity="0"/></radialGradient></defs>',
+        f'<g transform="translate({moon_x},{moon_y})"><circle class="glow o" r="104" fill="url(#moonlight)"/>'
+        '<circle r="54" fill="#fef3c7"/><g fill="#e7d9a8"><circle cx="-20" cy="-16" r="11"/>'
+        '<circle cx="17" cy="-27" r="6"/><circle cx="22" cy="12" r="14"/><circle cx="-14" cy="24" r="8"/>'
+        '<circle cx="-36" cy="7" r="5"/></g></g>',
+        '<g class="across"><g class="climb">',
+    ]
+    for _ in range(14):
+        out.append(
+            f'<circle class="spark" cx="{rng.randint(-60, -34)}" cy="{rng.randint(0, 28)}" '
+            f'r="{number(rng.uniform(1, 2.4))}" fill="{rng.choice(["#fde047", "#fff", "#fbbf24"])}" '
+            f'style="animation-delay:-{number(rng.uniform(0, 1.2))}s"/>'
+        )
+    # Harness first, then the far pair of gazelles, then the near pair.
+    out.append(
+        '<path d="M34,2 C60,10 70,-2 84,-2 S140,4 150,-2 S200,2 214,-2 M24,-20 C60,-16 130,-12 206,-10" '
+        'fill="none" stroke="#fbbf24" stroke-width="1.6"/>'
+    )
+    out += [gazelle(106, -10, "#a9743f", 0.2), gazelle(180, -10, "#a9743f", 0.35)]
+    out += [gazelle(90, 2, "#d9a066", 0), gazelle(164, 2, "#d9a066", 0.12), gazelle(238, 0, "#d9a066", 0.28)]
+    return out + [sleigh(), "</g></g>"]
+
+
 def christmas_svg(rows, height):
     rng, middle = random.Random(12), PAGE / 2
-    star_x, star_y = MARGIN + (rows[0][0][0] + 0.5) * CHAR, MARGIN + 12
+    star_x, star_y = MARGIN + (rows[SKY][0][0] + 0.5) * CHAR, MARGIN + SKY * LINE + 12
     out = [
         '<defs><radialGradient id="halo"><stop stop-color="#fde047" stop-opacity=".75"/>'
         '<stop offset="1" stop-color="#fde047" stop-opacity="0"/></radialGradient></defs>',
         *snow(rng, 45, height + 40, near=False),
+        *santa(rng),
         f'<circle class="halo o" cx="{star_x}" cy="{star_y}" r="34" fill="url(#halo)"/>',
     ]
     points = " ".join(
@@ -135,7 +221,7 @@ def christmas_svg(rows, height):
         for i, r in enumerate([12, 5] * 5)
     )
     out.append(f'<polygon class="star o" points="{points}" fill="#fde047"/>')
-    for index, row in enumerate(rows[1:], 1):
+    for index, row in enumerate(rows[SKY + 1:], SKY + 1):
         top = MARGIN + index * LINE
         for column, word, color in row:
             if color == "orange":
@@ -143,7 +229,7 @@ def christmas_svg(rows, height):
                 continue
             style = f' class="w" style="--c:{COLORS[color][0]};animation-delay:{number(index * 0.16 - 5)}s"'
             out.append(text(column, top, word, color, style))
-    for index, command in enumerate(TREE):
+    for index, command in enumerate(TREE, SKY):
         reach = len(command) * CHAR / 2 + 20
         y = MARGIN + (index + 1) * LINE + LINE - 1  # between two rows, to keep words readable
         for strand in range(STRANDS):
@@ -225,7 +311,7 @@ def to_svg(name):
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {PAGE} {height}" role="img">',
         f"<title>{escape(TITLES[name])}</title>",
         f"<style>{BASE_CSS}{css}{''.join(clock.css)}",
-        "@media (prefers-reduced-motion:reduce){*{animation:none!important}.snow,.bat{display:none}}</style>",
+        "@media (prefers-reduced-motion:reduce){*{animation:none!important}.snow,.bat,.across{display:none}}</style>",
         f'<clipPath id="frame"><rect width="{PAGE}" height="{height}" rx="16"/></clipPath>',
         '<g clip-path="url(#frame)">',
         f'<rect width="{PAGE}" height="{height}" fill="#0d1117"/>',
