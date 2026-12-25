@@ -198,7 +198,7 @@ def santa(rng):
         )
     # Harness first, then the far pair of gazelles, then the near pair.
     out.append(
-        '<path d="M34,2 C60,10 70,-2 84,-2 S140,4 150,-2 S200,2 214,-2 M24,-20 C60,-16 130,-12 206,-10" '
+        '<path d="M34,2 C60,10 70,-2 84,-2 S140,4 150,-2 S200,4 246,-4 M24,-20 C60,-16 130,-12 248,-8" '
         'fill="none" stroke="#fbbf24" stroke-width="1.6"/>'
     )
     out += [gazelle(106, -10, "#a9743f", 0.2), gazelle(180, -10, "#a9743f", 0.35)]
