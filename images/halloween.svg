@@ -1,12 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 764 685" role="img">
-<title>Halloween pumpkin made of error messages</title>
+<title>Halloween pumpkin made of error messages, with a flickering candle and bats</title>
 <style>
 text{font:600 18px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}
-@keyframes blink{50%{opacity:.3}}
-.b{animation:blink 2.4s ease-in-out infinite}
-@media (prefers-reduced-motion:reduce){.b{animation:none}}
-</style>
-<rect width="764" height="685" rx="16" fill="#0d1117"/>
+.o{transform-box:fill-box;transform-origin:center}
+@keyframes cursor{50%{opacity:0}}
+.cursor{animation:cursor .8s step-end infinite}
+
+@keyframes flicker{0%{opacity:1}7%{opacity:.72}11%{opacity:.95}23%{opacity:.6}27%{opacity:.9}41%{opacity:1}52%{opacity:.7}58%{opacity:.98}74%{opacity:.65}79%{opacity:.9}100%{opacity:1}}
+.fire{animation:flicker 1.7s linear infinite}
+.aura{animation:flicker 2.9s linear infinite}
+@keyframes blink{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.06)}}
+.eye{animation:blink 5s linear infinite;transform-box:fill-box;transform-origin:center 70%}
+@keyframes glitch{0%,90%,100%{transform:none;fill:var(--c)}91%{transform:translate(4px,-1px);fill:#ff3b3b}93%{transform:translate(-5px,1px);fill:#22d3ee}95%{transform:translate(3px,0) skewX(-18deg);fill:#ff3b3b}97%{transform:translate(-2px,0);fill:#fff}}
+.g{animation:glitch linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes fly{0%{transform:translate(var(--a),0)}25%{transform:translate(calc(var(--a)*.5 + var(--b)*.5),-34px)}50%{transform:translate(calc(var(--a)*.1 + var(--b)*.9),26px)}70%,100%{transform:translate(var(--b),-60px)}}
+.bat{animation:fly ease-in-out infinite}
+@keyframes flap{to{transform:scaleY(-.35)}}
+.wing{animation:flap .16s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center 60%}
+@keyframes t0{0%{opacity:0}0.46%{opacity:1}}.t0{opacity:1;animation:t0 12s step-end infinite}@keyframes t1{0%{opacity:0}0.92%{opacity:1}}.t1{opacity:1;animation:t1 12s step-end infinite}@keyframes t2{0%{opacity:0}1.38%{opacity:1}}.t2{opacity:1;animation:t2 12s step-end infinite}@keyframes t3{0%{opacity:0}1.84%{opacity:1}}.t3{opacity:1;animation:t3 12s step-end infinite}@keyframes t4{0%{opacity:0}2.3%{opacity:1}}.t4{opacity:1;animation:t4 12s step-end infinite}@keyframes t5{0%{opacity:0}2.76%{opacity:1}}.t5{opacity:1;animation:t5 12s step-end infinite}@keyframes t6{0%{opacity:0}3.22%{opacity:1}}.t6{opacity:1;animation:t6 12s step-end infinite}@keyframes t7{0%{opacity:0}3.68%{opacity:1}}.t7{opacity:1;animation:t7 12s step-end infinite}@keyframes t8{0%{opacity:0}4.14%{opacity:1}}.t8{opacity:1;animation:t8 12s step-end infinite}@keyframes t9{0%{opacity:0}4.6%{opacity:1}}.t9{opacity:1;animation:t9 12s step-end infinite}@keyframes t10{0%{opacity:0}5.06%{opacity:1}}.t10{opacity:1;animation:t10 12s step-end infinite}@keyframes t11{0%{opacity:0}5.52%{opacity:1}}.t11{opacity:1;animation:t11 12s step-end infinite}@keyframes t12{0%{opacity:0}5.98%{opacity:1}}.t12{opacity:1;animation:t12 12s step-end infinite}@keyframes t13{0%{opacity:0}6.44%{opacity:1}}.t13{opacity:1;animation:t13 12s step-end infinite}@keyframes t14{0%{opacity:0}6.9%{opacity:1}}.t14{opacity:1;animation:t14 12s step-end infinite}@keyframes t15{0%{opacity:0}7.36%{opacity:1}}.t15{opacity:1;animation:t15 12s step-end infinite}@keyframes t16{0%{opacity:0}7.82%{opacity:1}}.t16{opacity:1;animation:t16 12s step-end infinite}@keyframes t17{0%{opacity:0}8.28%{opacity:1}}.t17{opacity:1;animation:t17 12s step-end infinite}@keyframes t18{0%{opacity:0}8.74%{opacity:1}}.t18{opacity:1;animation:t18 12s step-end infinite}@keyframes t19{0%{opacity:0}9.2%{opacity:1}}.t19{opacity:1;animation:t19 12s step-end infinite}@keyframes t20{0%{opacity:0}9.66%{opacity:1}}.t20{opacity:1;animation:t20 12s step-end infinite}@keyframes t21{0%{opacity:0}10.11%{opacity:1}}.t21{opacity:1;animation:t21 12s step-end infinite}@keyframes t22{0%{opacity:0}10.57%{opacity:1}}.t22{opacity:1;animation:t22 12s step-end infinite}@keyframes t23{0%{opacity:0}11.03%{opacity:1}}.t23{opacity:1;animation:t23 12s step-end infinite}@keyframes t24{0%{opacity:0}11.49%{opacity:1}}.t24{opacity:1;animation:t24 12s step-end infinite}@keyframes t25{0%{opacity:0}11.95%{opacity:1}}.t25{opacity:1;animation:t25 12s step-end infinite}@keyframes t26{0%{opacity:0}12.41%{opacity:1}}.t26{opacity:1;animation:t26 12s step-end infinite}@keyframes t27{0%{opacity:0}12.87%{opacity:1}}.t27{opacity:1;animation:t27 12s step-end infinite}@keyframes t28{0%{opacity:0}13.33%{opacity:1}}.t28{opacity:1;animation:t28 12s step-end infinite}@keyframes t29{0%{opacity:0}16.67%{opacity:1}}.t29{opacity:1;animation:t29 12s step-end infinite}@keyframes t30{0%{opacity:0}16.67%{opacity:1}26.67%{opacity:0}}.t30{opacity:0;animation:t30 12s step-end infinite}@keyframes t31{0%{opacity:0}26.67%{opacity:1}36.67%{opacity:0}}.t31{opacity:0;animation:t31 12s step-end infinite}@keyframes t32{0%{opacity:0}36.67%{opacity:1}45%{opacity:0}}.t32{opacity:0;animation:t32 12s step-end infinite}@keyframes t33{0%{opacity:0}45%{opacity:1}55%{opacity:0}}.t33{opacity:0;animation:t33 12s step-end infinite}@keyframes t34{0%{opacity:0}55%{opacity:1}}.t34{opacity:1;animation:t34 12s step-end infinite}@keyframes t35{0%{opacity:0}13.33%{opacity:1}}.t35{opacity:1;animation:t35 12s step-end infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.snow,.bat{display:none}}</style>
+<clipPath id="frame"><rect width="764" height="685" rx="16"/></clipPath>
+<g clip-path="url(#frame)">
+<rect width="764" height="685" fill="#0d1117"/>
+<defs><radialGradient id="aura"><stop stop-color="#f97316" stop-opacity=".42"/><stop offset="1" stop-color="#f97316" stop-opacity="0"/></radialGradient><radialGradient id="fire" gradientUnits="userSpaceOnUse" cx="382" cy="420" r="290"><stop stop-color="#fff7c2"/><stop offset=".4" stop-color="#fde047"/><stop offset="1" stop-color="#f97316"/></radialGradient></defs>
+<ellipse class="aura" cx="382" cy="330" rx="372" ry="300" fill="url(#aura)"/>
 <text x="393" y="48" fill="#4ade80" textLength="22" lengthAdjust="spacingAndGlyphs">_/</text>
 <text x="360" y="73" fill="#4ade80" textLength="33" lengthAdjust="spacingAndGlyphs">|||</text>
 <text x="250" y="98" fill="#fb923c" textLength="176" lengthAdjust="spacingAndGlyphs">CrashLoopBackOff</text>
@@ -15,133 +32,180 @@ text{font:600 18px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-sp
 <text x="173" y="123" fill="#fb923c" textLength="88" lengthAdjust="spacingAndGlyphs">segfault</text>
 <text x="272" y="123" fill="#f87171" textLength="33" lengthAdjust="spacingAndGlyphs">404</text>
 <text x="316" y="123" fill="#fb923c" textLength="99" lengthAdjust="spacingAndGlyphs">chmod 777</text>
-<text x="426" y="123" fill="#e6edf3" textLength="66" lengthAdjust="spacingAndGlyphs">orphan</text>
+<text x="426" y="123" fill="#e6edf3" textLength="66" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#e6edf3;animation-duration:6.33s;animation-delay:-5.97s">orphan</text>
 <text x="503" y="123" fill="#c084fc" textLength="77" lengthAdjust="spacingAndGlyphs">kill -9</text>
 <text x="140" y="148" fill="#fb923c" textLength="88" lengthAdjust="spacingAndGlyphs">rm -rf /</text>
-<text x="239" y="148" fill="#f87171" textLength="33" lengthAdjust="spacingAndGlyphs">502</text>
+<text x="239" y="148" fill="#f87171" textLength="33" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#f87171;animation-duration:6.35s;animation-delay:-1.56s">502</text>
 <text x="283" y="148" fill="#fb923c" textLength="99" lengthAdjust="spacingAndGlyphs">OOMKilled</text>
 <text x="393" y="148" fill="#e6edf3" textLength="132" lengthAdjust="spacingAndGlyphs">ECONNREFUSED</text>
-<text x="536" y="148" fill="#c084fc" textLength="33" lengthAdjust="spacingAndGlyphs">503</text>
+<text x="536" y="148" fill="#c084fc" textLength="33" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#c084fc;animation-duration:5.08s;animation-delay:-1.42s">503</text>
 <text x="580" y="148" fill="#fb923c" textLength="33" lengthAdjust="spacingAndGlyphs">lag</text>
 <text x="107" y="173" fill="#f87171" textLength="99" lengthAdjust="spacingAndGlyphs">ETIMEDOUT</text>
-<text x="217" y="173" fill="#fb923c" textLength="132" lengthAdjust="spacingAndGlyphs">kernel panic</text>
+<text x="217" y="173" fill="#fb923c" textLength="132" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#fb923c;animation-duration:7.99s;animation-delay:-1.11s">kernel panic</text>
 <text x="360" y="173" fill="#e6edf3" textLength="88" lengthAdjust="spacingAndGlyphs">NXDOMAIN</text>
-<text x="459" y="173" fill="#c084fc" textLength="88" lengthAdjust="spacingAndGlyphs">rollback</text>
-<text x="558" y="173" fill="#fb923c" textLength="44" lengthAdjust="spacingAndGlyphs">root</text>
+<text x="459" y="173" fill="#c084fc" textLength="88" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#c084fc;animation-duration:4.01s;animation-delay:-3.49s">rollback</text>
+<text x="558" y="173" fill="#fb923c" textLength="44" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#fb923c;animation-duration:5.08s;animation-delay:-4.99s">root</text>
 <text x="613" y="173" fill="#f87171" textLength="33" lengthAdjust="spacingAndGlyphs">500</text>
-<text x="96" y="198" fill="#fb923c" textLength="33" lengthAdjust="spacingAndGlyphs">504</text>
+<text x="96" y="198" fill="#fb923c" textLength="33" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#fb923c;animation-duration:8.81s;animation-delay:-4.75s">504</text>
 <text x="140" y="198" fill="#e6edf3" textLength="77" lengthAdjust="spacingAndGlyphs">kill -9</text>
-<rect x="228" y="180" width="33" height="26" fill="#fde047" class="b"/>
-<text x="272" y="198" fill="#c084fc" textLength="132" lengthAdjust="spacingAndGlyphs">expired cert</text>
+<text x="272" y="198" fill="#c084fc" textLength="132" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#c084fc;animation-duration:8.7s;animation-delay:-6.01s">expired cert</text>
 <text x="415" y="198" fill="#fb923c" textLength="22" lengthAdjust="spacingAndGlyphs">?!</text>
 <text x="448" y="198" fill="#f87171" textLength="33" lengthAdjust="spacingAndGlyphs">403</text>
-<rect x="492" y="180" width="33" height="26" fill="#fde047" class="b"/>
-<text x="536" y="198" fill="#fb923c" textLength="77" lengthAdjust="spacingAndGlyphs">Evicted</text>
-<text x="624" y="198" fill="#e6edf3" textLength="33" lengthAdjust="spacingAndGlyphs">NaN</text>
+<text x="536" y="198" fill="#fb923c" textLength="77" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#fb923c;animation-duration:5.81s;animation-delay:-0.96s">Evicted</text>
+<text x="624" y="198" fill="#e6edf3" textLength="33" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#e6edf3;animation-duration:4.33s;animation-delay:-1.3s">NaN</text>
 <text x="85" y="223" fill="#c084fc" textLength="33" lengthAdjust="spacingAndGlyphs">502</text>
-<text x="129" y="223" fill="#fb923c" textLength="33" lengthAdjust="spacingAndGlyphs">EOF</text>
-<text x="173" y="223" fill="#f87171" textLength="33" lengthAdjust="spacingAndGlyphs">503</text>
-<rect x="217" y="205" width="55" height="26" fill="#fde047" class="b"/>
-<text x="283" y="223" fill="#fb923c" textLength="55" lengthAdjust="spacingAndGlyphs">drift</text>
-<text x="349" y="223" fill="#e6edf3" textLength="121" lengthAdjust="spacingAndGlyphs">core dumped</text>
-<rect x="481" y="205" width="55" height="26" fill="#fde047" class="b"/>
+<text x="129" y="223" fill="#fb923c" textLength="33" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#fb923c;animation-duration:7.39s;animation-delay:-2.5s">EOF</text>
+<text x="173" y="223" fill="#f87171" textLength="33" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#f87171;animation-duration:8.09s;animation-delay:-3.89s">503</text>
+<text x="283" y="223" fill="#fb923c" textLength="55" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#fb923c;animation-duration:6.41s;animation-delay:-4.51s">drift</text>
+<text x="349" y="223" fill="#e6edf3" textLength="121" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#e6edf3;animation-duration:8.88s;animation-delay:-0.2s">core dumped</text>
 <text x="547" y="223" fill="#c084fc" textLength="44" lengthAdjust="spacingAndGlyphs">root</text>
 <text x="602" y="223" fill="#fb923c" textLength="66" lengthAdjust="spacingAndGlyphs">daemon</text>
-<text x="74" y="248" fill="#f87171" textLength="33" lengthAdjust="spacingAndGlyphs">404</text>
+<text x="74" y="248" fill="#f87171" textLength="33" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#f87171;animation-duration:7.94s;animation-delay:-2.91s">404</text>
 <text x="118" y="248" fill="#fb923c" textLength="77" lengthAdjust="spacingAndGlyphs">kill -9</text>
-<rect x="206" y="230" width="77" height="26" fill="#fde047" class="b"/>
-<text x="294" y="248" fill="#e6edf3" textLength="88" lengthAdjust="spacingAndGlyphs">NotReady</text>
+<text x="294" y="248" fill="#e6edf3" textLength="88" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#e6edf3;animation-duration:4.23s;animation-delay:-0.77s">NotReady</text>
 <text x="393" y="248" fill="#c084fc" textLength="66" lengthAdjust="spacingAndGlyphs">zombie</text>
-<rect x="470" y="230" width="77" height="26" fill="#fde047" class="b"/>
-<text x="558" y="248" fill="#fb923c" textLength="33" lengthAdjust="spacingAndGlyphs">lag</text>
+<text x="558" y="248" fill="#fb923c" textLength="33" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#fb923c;animation-duration:7.78s;animation-delay:-7.23s">lag</text>
 <text x="602" y="248" fill="#f87171" textLength="44" lengthAdjust="spacingAndGlyphs">null</text>
-<text x="657" y="248" fill="#fb923c" textLength="22" lengthAdjust="spacingAndGlyphs">?!</text>
+<text x="657" y="248" fill="#fb923c" textLength="22" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#fb923c;animation-duration:5.77s;animation-delay:-3.03s">?!</text>
 <text x="63" y="273" fill="#e6edf3" textLength="110" lengthAdjust="spacingAndGlyphs">force push</text>
-<rect x="184" y="255" width="121" height="26" fill="#fde047" class="b"/>
-<text x="316" y="273" fill="#c084fc" textLength="77" lengthAdjust="spacingAndGlyphs">SIGKILL</text>
+<text x="316" y="273" fill="#c084fc" textLength="77" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#c084fc;animation-duration:7.74s;animation-delay:-6.17s">SIGKILL</text>
 <text x="404" y="273" fill="#fb923c" textLength="33" lengthAdjust="spacingAndGlyphs">502</text>
-<rect x="448" y="255" width="121" height="26" fill="#fde047" class="b"/>
-<text x="580" y="273" fill="#f87171" textLength="110" lengthAdjust="spacingAndGlyphs">state lock</text>
-<text x="63" y="298" fill="#fb923c" textLength="33" lengthAdjust="spacingAndGlyphs">504</text>
-<text x="107" y="298" fill="#e6edf3" textLength="99" lengthAdjust="spacingAndGlyphs">OOMKilled</text>
-<text x="217" y="298" fill="#c084fc" textLength="99" lengthAdjust="spacingAndGlyphs">chmod 777</text>
-<text x="327" y="298" fill="#fb923c" textLength="88" lengthAdjust="spacingAndGlyphs">exit 137</text>
+<text x="580" y="273" fill="#f87171" textLength="110" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#f87171;animation-duration:8.73s;animation-delay:-0.8s">state lock</text>
+<text x="63" y="298" fill="#fb923c" textLength="33" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#fb923c;animation-duration:7.05s;animation-delay:-6.48s">504</text>
+<text x="107" y="298" fill="#e6edf3" textLength="99" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#e6edf3;animation-duration:8.62s;animation-delay:-4.7s">OOMKilled</text>
+<text x="217" y="298" fill="#c084fc" textLength="99" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#c084fc;animation-duration:5.58s;animation-delay:-0.99s">chmod 777</text>
+<text x="327" y="298" fill="#fb923c" textLength="88" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#fb923c;animation-duration:4.74s;animation-delay:-3.27s">exit 137</text>
 <text x="426" y="298" fill="#f87171" textLength="77" lengthAdjust="spacingAndGlyphs">Evicted</text>
-<text x="514" y="298" fill="#fb923c" textLength="77" lengthAdjust="spacingAndGlyphs">:latest</text>
+<text x="514" y="298" fill="#fb923c" textLength="77" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#fb923c;animation-duration:4.24s;animation-delay:-4.19s">:latest</text>
 <text x="602" y="298" fill="#e6edf3" textLength="33" lengthAdjust="spacingAndGlyphs">OOM</text>
 <text x="646" y="298" fill="#c084fc" textLength="44" lengthAdjust="spacingAndGlyphs">root</text>
-<text x="63" y="323" fill="#fb923c" textLength="44" lengthAdjust="spacingAndGlyphs">null</text>
+<text x="63" y="323" fill="#fb923c" textLength="44" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#fb923c;animation-duration:6.97s;animation-delay:-5.76s">null</text>
 <text x="118" y="323" fill="#f87171" textLength="33" lengthAdjust="spacingAndGlyphs">500</text>
-<rect x="162" y="305" width="22" height="26" fill="#fde047" class="b"/>
 <text x="195" y="323" fill="#fb923c" textLength="77" lengthAdjust="spacingAndGlyphs">SIGKILL</text>
-<text x="283" y="323" fill="#e6edf3" textLength="33" lengthAdjust="spacingAndGlyphs">403</text>
+<text x="283" y="323" fill="#e6edf3" textLength="33" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#e6edf3;animation-duration:8.58s;animation-delay:-0.28s">403</text>
 <text x="327" y="323" fill="#c084fc" textLength="22" lengthAdjust="spacingAndGlyphs">?!</text>
-<rect x="360" y="305" width="33" height="26" fill="#fde047" class="b"/>
 <text x="404" y="323" fill="#fb923c" textLength="66" lengthAdjust="spacingAndGlyphs">zombie</text>
-<text x="481" y="323" fill="#f87171" textLength="33" lengthAdjust="spacingAndGlyphs">404</text>
+<text x="481" y="323" fill="#f87171" textLength="33" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#f87171;animation-duration:7.66s;animation-delay:-7.27s">404</text>
 <text x="525" y="323" fill="#fb923c" textLength="33" lengthAdjust="spacingAndGlyphs">NaN</text>
-<rect x="569" y="305" width="22" height="26" fill="#fde047" class="b"/>
 <text x="602" y="323" fill="#e6edf3" textLength="88" lengthAdjust="spacingAndGlyphs">it&#x27;s DNS</text>
-<text x="63" y="348" fill="#c084fc" textLength="88" lengthAdjust="spacingAndGlyphs">rm -rf /</text>
-<rect x="162" y="330" width="55" height="26" fill="#fde047" class="b"/>
+<text x="63" y="348" fill="#c084fc" textLength="88" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#c084fc;animation-duration:6.17s;animation-delay:-0.92s">rm -rf /</text>
 <text x="228" y="348" fill="#fb923c" textLength="99" lengthAdjust="spacingAndGlyphs">OOMKilled</text>
-<rect x="338" y="330" width="77" height="26" fill="#fde047" class="b"/>
-<text x="426" y="348" fill="#f87171" textLength="99" lengthAdjust="spacingAndGlyphs">chmod 777</text>
-<rect x="536" y="330" width="55" height="26" fill="#fde047" class="b"/>
+<text x="426" y="348" fill="#f87171" textLength="99" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#f87171;animation-duration:6.27s;animation-delay:-6.26s">chmod 777</text>
 <text x="602" y="348" fill="#fb923c" textLength="44" lengthAdjust="spacingAndGlyphs">root</text>
 <text x="657" y="348" fill="#e6edf3" textLength="33" lengthAdjust="spacingAndGlyphs">EOF</text>
 <text x="63" y="373" fill="#c084fc" textLength="88" lengthAdjust="spacingAndGlyphs">exit 137</text>
-<rect x="162" y="355" width="99" height="26" fill="#fde047" class="b"/>
 <text x="272" y="373" fill="#fb923c" textLength="132" lengthAdjust="spacingAndGlyphs">kernel panic</text>
 <text x="415" y="373" fill="#f87171" textLength="66" lengthAdjust="spacingAndGlyphs">daemon</text>
-<rect x="492" y="355" width="99" height="26" fill="#fde047" class="b"/>
 <text x="602" y="373" fill="#fb923c" textLength="88" lengthAdjust="spacingAndGlyphs">segfault</text>
-<text x="74" y="398" fill="#e6edf3" textLength="66" lengthAdjust="spacingAndGlyphs">zombie</text>
-<text x="151" y="398" fill="#c084fc" textLength="22" lengthAdjust="spacingAndGlyphs">?!</text>
-<rect x="184" y="380" width="88" height="26" fill="#fde047" class="b"/>
+<text x="74" y="398" fill="#e6edf3" textLength="66" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#e6edf3;animation-duration:6.02s;animation-delay:-0.88s">zombie</text>
+<text x="151" y="398" fill="#c084fc" textLength="22" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#c084fc;animation-duration:8.94s;animation-delay:-8.58s">?!</text>
 <text x="283" y="398" fill="#fb923c" textLength="33" lengthAdjust="spacingAndGlyphs">504</text>
-<rect x="327" y="380" width="99" height="26" fill="#fde047" class="b"/>
 <text x="437" y="398" fill="#f87171" textLength="33" lengthAdjust="spacingAndGlyphs">OOM</text>
-<rect x="481" y="380" width="88" height="26" fill="#fde047" class="b"/>
-<text x="580" y="398" fill="#fb923c" textLength="55" lengthAdjust="spacingAndGlyphs">drift</text>
+<text x="580" y="398" fill="#fb923c" textLength="55" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#fb923c;animation-duration:4.45s;animation-delay:-1.21s">drift</text>
 <text x="646" y="398" fill="#e6edf3" textLength="33" lengthAdjust="spacingAndGlyphs">500</text>
 <text x="85" y="423" fill="#c084fc" textLength="77" lengthAdjust="spacingAndGlyphs">SIGKILL</text>
-<text x="173" y="423" fill="#fb923c" textLength="33" lengthAdjust="spacingAndGlyphs">404</text>
-<rect x="217" y="405" width="319" height="26" fill="#fde047" class="b"/>
+<text x="173" y="423" fill="#fb923c" textLength="33" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#fb923c;animation-duration:7.93s;animation-delay:-6.15s">404</text>
 <text x="547" y="423" fill="#f87171" textLength="77" lengthAdjust="spacingAndGlyphs">Evicted</text>
 <text x="635" y="423" fill="#fb923c" textLength="33" lengthAdjust="spacingAndGlyphs">EOF</text>
 <text x="96" y="448" fill="#e6edf3" textLength="154" lengthAdjust="spacingAndGlyphs">merge conflict</text>
-<rect x="261" y="430" width="66" height="26" fill="#fde047" class="b"/>
-<text x="338" y="448" fill="#c084fc" textLength="22" lengthAdjust="spacingAndGlyphs">?!</text>
-<rect x="371" y="430" width="11" height="26" fill="#fde047" class="b"/>
+<text x="338" y="448" fill="#c084fc" textLength="22" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#c084fc;animation-duration:7.52s;animation-delay:-2.11s">?!</text>
 <text x="393" y="448" fill="#fb923c" textLength="22" lengthAdjust="spacingAndGlyphs">?!</text>
-<rect x="426" y="430" width="66" height="26" fill="#fde047" class="b"/>
 <text x="503" y="448" fill="#f87171" textLength="110" lengthAdjust="spacingAndGlyphs">force push</text>
 <text x="624" y="448" fill="#fb923c" textLength="33" lengthAdjust="spacingAndGlyphs">503</text>
-<text x="107" y="473" fill="#e6edf3" textLength="88" lengthAdjust="spacingAndGlyphs">it&#x27;s DNS</text>
+<text x="107" y="473" fill="#e6edf3" textLength="88" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#e6edf3;animation-duration:8.73s;animation-delay:-5.67s">it&#x27;s DNS</text>
 <text x="206" y="473" fill="#c084fc" textLength="33" lengthAdjust="spacingAndGlyphs">504</text>
-<text x="250" y="473" fill="#fb923c" textLength="99" lengthAdjust="spacingAndGlyphs">chmod 777</text>
+<text x="250" y="473" fill="#fb923c" textLength="99" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#fb923c;animation-duration:6.73s;animation-delay:-1.69s">chmod 777</text>
 <text x="360" y="473" fill="#f87171" textLength="33" lengthAdjust="spacingAndGlyphs">NaN</text>
 <text x="404" y="473" fill="#fb923c" textLength="88" lengthAdjust="spacingAndGlyphs">rollback</text>
 <text x="503" y="473" fill="#e6edf3" textLength="88" lengthAdjust="spacingAndGlyphs">rm -rf /</text>
 <text x="602" y="473" fill="#c084fc" textLength="44" lengthAdjust="spacingAndGlyphs">null</text>
 <text x="140" y="498" fill="#fb923c" textLength="55" lengthAdjust="spacingAndGlyphs">drift</text>
-<text x="206" y="498" fill="#f87171" textLength="33" lengthAdjust="spacingAndGlyphs">403</text>
+<text x="206" y="498" fill="#f87171" textLength="33" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#f87171;animation-duration:7.22s;animation-delay:-5.33s">403</text>
 <text x="250" y="498" fill="#fb923c" textLength="99" lengthAdjust="spacingAndGlyphs">ETIMEDOUT</text>
-<text x="360" y="498" fill="#e6edf3" textLength="88" lengthAdjust="spacingAndGlyphs">exit 137</text>
+<text x="360" y="498" fill="#e6edf3" textLength="88" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#e6edf3;animation-duration:8.21s;animation-delay:-7.15s">exit 137</text>
 <text x="459" y="498" fill="#c084fc" textLength="33" lengthAdjust="spacingAndGlyphs">500</text>
 <text x="503" y="498" fill="#fb923c" textLength="66" lengthAdjust="spacingAndGlyphs">orphan</text>
 <text x="580" y="498" fill="#f87171" textLength="33" lengthAdjust="spacingAndGlyphs">404</text>
 <text x="173" y="523" fill="#fb923c" textLength="88" lengthAdjust="spacingAndGlyphs">NXDOMAIN</text>
 <text x="272" y="523" fill="#e6edf3" textLength="88" lengthAdjust="spacingAndGlyphs">segfault</text>
-<text x="371" y="523" fill="#c084fc" textLength="176" lengthAdjust="spacingAndGlyphs">CrashLoopBackOff</text>
+<text x="371" y="523" fill="#c084fc" textLength="176" lengthAdjust="spacingAndGlyphs" class="g" style="--c:#c084fc;animation-duration:8.18s;animation-delay:-7.67s">CrashLoopBackOff</text>
 <text x="558" y="523" fill="#fb923c" textLength="22" lengthAdjust="spacingAndGlyphs">?!</text>
 <text x="250" y="548" fill="#f87171" textLength="99" lengthAdjust="spacingAndGlyphs">disk full</text>
 <text x="360" y="548" fill="#fb923c" textLength="143" lengthAdjust="spacingAndGlyphs">Friday deploy</text>
+<g class="fire" fill="url(#fire)">
+<g class="eye"><rect x="228" y="180" width="33" height="26"/><rect x="217" y="205" width="55" height="26"/><rect x="206" y="230" width="77" height="26"/><rect x="184" y="255" width="121" height="26"/></g>
+<g class="eye"><rect x="492" y="180" width="33" height="26"/><rect x="481" y="205" width="55" height="26"/><rect x="470" y="230" width="77" height="26"/><rect x="448" y="255" width="121" height="26"/></g>
+<rect x="162" y="305" width="22" height="26"/>
+<rect x="360" y="305" width="33" height="26"/>
+<rect x="569" y="305" width="22" height="26"/>
+<rect x="162" y="330" width="55" height="26"/>
+<rect x="338" y="330" width="77" height="26"/>
+<rect x="536" y="330" width="55" height="26"/>
+<rect x="162" y="355" width="99" height="26"/>
+<rect x="492" y="355" width="99" height="26"/>
+<rect x="184" y="380" width="88" height="26"/>
+<rect x="327" y="380" width="99" height="26"/>
+<rect x="481" y="380" width="88" height="26"/>
+<rect x="217" y="405" width="319" height="26"/>
+<rect x="261" y="430" width="66" height="26"/>
+<rect x="371" y="430" width="11" height="26"/>
+<rect x="426" y="430" width="66" height="26"/>
+</g>
+<g class="bat" style="--a:-60px;--b:824px;animation-duration:9s;animation-delay:-0s"><g transform="translate(0,70) scale(1.0)"><path class="wing" d="M0,-4 C2,-9 4,-9 5,-5 C10,-14 20,-15 30,-9 C24,-7 22,-3 22,2 C17,-2 12,-1 9,4 C6,1 3,2 0,7 C-3,2 -6,1 -9,4 C-12,-1 -17,-2 -22,2 C-22,-3 -24,-7 -30,-9 C-20,-15 -10,-14 -5,-5 C-4,-9 -2,-9 0,-4Z" fill="#a371f7"/></g></g>
+<g class="bat" style="--a:824px;--b:-60px;animation-duration:12s;animation-delay:-5s"><g transform="translate(0,150) scale(0.7)"><path class="wing" d="M0,-4 C2,-9 4,-9 5,-5 C10,-14 20,-15 30,-9 C24,-7 22,-3 22,2 C17,-2 12,-1 9,4 C6,1 3,2 0,7 C-3,2 -6,1 -9,4 C-12,-1 -17,-2 -22,2 C-22,-3 -24,-7 -30,-9 C-20,-15 -10,-14 -5,-5 C-4,-9 -2,-9 0,-4Z" fill="#a371f7"/></g></g>
+<g class="bat" style="--a:-60px;--b:824px;animation-duration:14s;animation-delay:-9s"><g transform="translate(0,330) scale(0.8)"><path class="wing" d="M0,-4 C2,-9 4,-9 5,-5 C10,-14 20,-15 30,-9 C24,-7 22,-3 22,2 C17,-2 12,-1 9,4 C6,1 3,2 0,7 C-3,2 -6,1 -9,4 C-12,-1 -17,-2 -22,2 C-22,-3 -24,-7 -30,-9 C-20,-15 -10,-14 -5,-5 C-4,-9 -2,-9 0,-4Z" fill="#a371f7"/></g></g>
+<g class="bat" style="--a:824px;--b:-60px;animation-duration:11s;animation-delay:-2s"><g transform="translate(0,500) scale(0.9)"><path class="wing" d="M0,-4 C2,-9 4,-9 5,-5 C10,-14 20,-15 30,-9 C24,-7 22,-3 22,2 C17,-2 12,-1 9,4 C6,1 3,2 0,7 C-3,2 -6,1 -9,4 C-12,-1 -17,-2 -22,2 C-22,-3 -24,-7 -30,-9 C-20,-15 -10,-14 -5,-5 C-4,-9 -2,-9 0,-4Z" fill="#a371f7"/></g></g>
 <text x="129" y="598" fill="#4ade80">$</text>
-<text x="151" y="598" fill="#e6edf3" textLength="319" lengthAdjust="spacingAndGlyphs">kubectl get pods -n graveyard</text>
-<text x="129" y="623" fill="#7d8590" textLength="495" lengthAdjust="spacingAndGlyphs">NAME      READY   STATUS             RESTARTS</text>
+<text x="151" y="598" fill="#e6edf3" class="t0">k</text>
+<text x="162" y="598" fill="#e6edf3" class="t1">u</text>
+<text x="173" y="598" fill="#e6edf3" class="t2">b</text>
+<text x="184" y="598" fill="#e6edf3" class="t3">e</text>
+<text x="195" y="598" fill="#e6edf3" class="t4">c</text>
+<text x="206" y="598" fill="#e6edf3" class="t5">t</text>
+<text x="217" y="598" fill="#e6edf3" class="t6">l</text>
+<text x="239" y="598" fill="#e6edf3" class="t8">g</text>
+<text x="250" y="598" fill="#e6edf3" class="t9">e</text>
+<text x="261" y="598" fill="#e6edf3" class="t10">t</text>
+<text x="283" y="598" fill="#e6edf3" class="t12">p</text>
+<text x="294" y="598" fill="#e6edf3" class="t13">o</text>
+<text x="305" y="598" fill="#e6edf3" class="t14">d</text>
+<text x="316" y="598" fill="#e6edf3" class="t15">s</text>
+<text x="338" y="598" fill="#e6edf3" class="t17">-</text>
+<text x="349" y="598" fill="#e6edf3" class="t18">n</text>
+<text x="371" y="598" fill="#e6edf3" class="t20">g</text>
+<text x="382" y="598" fill="#e6edf3" class="t21">r</text>
+<text x="393" y="598" fill="#e6edf3" class="t22">a</text>
+<text x="404" y="598" fill="#e6edf3" class="t23">v</text>
+<text x="415" y="598" fill="#e6edf3" class="t24">e</text>
+<text x="426" y="598" fill="#e6edf3" class="t25">y</text>
+<text x="437" y="598" fill="#e6edf3" class="t26">a</text>
+<text x="448" y="598" fill="#e6edf3" class="t27">r</text>
+<text x="459" y="598" fill="#e6edf3" class="t28">d</text>
+<g class="t29"><text x="129" y="623" fill="#7d8590" textLength="495" lengthAdjust="spacingAndGlyphs">NAME      READY   STATUS             RESTARTS</text></g>
+<g class="t30">
+<text x="129" y="648" fill="#e6edf3" textLength="143" lengthAdjust="spacingAndGlyphs">pumpkin   1/1</text>
+<text x="327" y="648" fill="#4ade80" textLength="77" lengthAdjust="spacingAndGlyphs">Running</text>
+<text x="536" y="648" fill="#fb923c" textLength="33" lengthAdjust="spacingAndGlyphs">663</text>
+</g>
+<g class="t31">
+<text x="129" y="648" fill="#e6edf3" textLength="143" lengthAdjust="spacingAndGlyphs">pumpkin   0/1</text>
+<text x="327" y="648" fill="#f87171" textLength="55" lengthAdjust="spacingAndGlyphs">Error</text>
+<text x="536" y="648" fill="#fb923c" textLength="33" lengthAdjust="spacingAndGlyphs">664</text>
+</g>
+<g class="t32">
+<text x="129" y="648" fill="#e6edf3" textLength="143" lengthAdjust="spacingAndGlyphs">pumpkin   1/1</text>
+<text x="327" y="648" fill="#4ade80" textLength="77" lengthAdjust="spacingAndGlyphs">Running</text>
+<text x="536" y="648" fill="#fb923c" textLength="33" lengthAdjust="spacingAndGlyphs">664</text>
+</g>
+<g class="t33">
+<text x="129" y="648" fill="#e6edf3" textLength="143" lengthAdjust="spacingAndGlyphs">pumpkin   0/1</text>
+<text x="327" y="648" fill="#f87171" textLength="99" lengthAdjust="spacingAndGlyphs">OOMKilled</text>
+<text x="536" y="648" fill="#fb923c" textLength="33" lengthAdjust="spacingAndGlyphs">665</text>
+</g>
+<g class="t34">
 <text x="129" y="648" fill="#e6edf3" textLength="143" lengthAdjust="spacingAndGlyphs">pumpkin   0/1</text>
 <text x="327" y="648" fill="#f87171" textLength="176" lengthAdjust="spacingAndGlyphs">CrashLoopBackOff</text>
 <text x="536" y="648" fill="#fb923c" textLength="33" lengthAdjust="spacingAndGlyphs">666</text>
-</svg>
+</g>
+<g class="t35"><rect class="cursor" x="473" y="583" width="10" height="19" fill="#7d8590"/></g>
+</g></svg>
